@@ -11,7 +11,7 @@ function param($key, $default = false) {
 
 
 // We return a simple text file (script).
-header('Content-Type: text/plain; charset=utf-8');
+header('Content-Type: text/plain; charset=us-ascii');	// With UTF-8, FreshRSS 1.31.1 does not find the update
 
 
 $versions = require('versions.php');
